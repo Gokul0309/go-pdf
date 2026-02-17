@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- PDF Document Icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,24h30l18,18v42c0,3.3 -2.7,6 -6,6h-42c-3.3,0 -6,-2.7 -6,-6v-54c0,-3.3 2.7,-6 6,-6z"/>
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M60,24v12c0,3.3 2.7,6 6,6h12z"/>
+    <!-- PDF Text -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M38,50h32v3h-32zM38,57h24v3h-24zM38,64h28v3h-28zM38,71h20v3h-20z"/>
+</vector>

@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color background
+color error
+color on_background
+color on_error
+color on_primary
+color on_primary_container
+color on_secondary
+color on_secondary_container
+color on_surface
+color on_surface_variant
+color outline
+color primary
+color primary_container
+color secondary
+color secondary_container
+color surface
+color surface_variant
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string dark_mode
+string error_loading_pdf
+string light_mode
+string no_recent_files
+string open_pdf
+string page_indicator
+string recent_files
+style Theme.GoPdf
